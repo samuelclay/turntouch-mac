@@ -127,11 +127,11 @@ static TTModeGoveeAPIClient *apiClient;
 #pragma mark - Action Images
 
 - (NSString *)imageTTModeGoveeDeviceOn {
-    return @"hue_on";
+    return @"electrical_connected";
 }
 
 - (NSString *)imageTTModeGoveeDeviceOff {
-    return @"hue_off";
+    return @"electrical_disconnected";
 }
 
 - (NSString *)imageTTModeGoveeDeviceToggle {
@@ -139,11 +139,11 @@ static TTModeGoveeAPIClient *apiClient;
 }
 
 - (NSString *)imageTTModeGoveeBrightnessUp {
-    return @"hue_brightness";
+    return @"hue_brightness_up";
 }
 
 - (NSString *)imageTTModeGoveeBrightnessDown {
-    return @"hue_brightness";
+    return @"hue_brightness_down";
 }
 
 #pragma mark - Action Methods
