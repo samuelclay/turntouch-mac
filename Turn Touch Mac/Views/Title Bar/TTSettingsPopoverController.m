@@ -157,7 +157,7 @@
     [perform.heightAnchor constraintEqualToConstant:36].active = YES;
     [self section:TTText(@"BUTTONS") views:@[mode, perform]];
 
-    NSArray *favorites = @[@"TTModeHomeAssistant", @"TTModeHue", @"TTModeNanoleaf", @"TTModeGovee", @"TTModeSonos", @"TTModeKasa"];
+    NSArray *favorites = @[@"TTModeHomeAssistant", @"TTModeHue", @"TTModeNanoleaf", @"TTModeTwinkly", @"TTModeGovee", @"TTModeSonos", @"TTModeKasa"];
     NSMutableArray *apps = [NSMutableArray array];
     for (NSString *name in self.showAllApps ? NSAppDelegate.modeMap.availableModes : favorites) {
         if ([name isEqualToString:@"TTModeNest"]) continue;
