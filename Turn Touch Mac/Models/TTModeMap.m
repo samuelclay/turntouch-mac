@@ -25,6 +25,7 @@
 #import "TTModeKasa.h"
 #import "TTModeGovee.h"
 #import "TTModeNanoleaf.h"
+#import "TTModeTwinkly.h"
 #import "TTModeCustom.h"
 #import "TTModeSpotify.h"
 #import "TTBatchActions.h"
@@ -57,6 +58,7 @@
                                   @"TTModeKasa",
                                   @"TTModeGovee",
                                   @"TTModeNanoleaf",
+                                  @"TTModeTwinkly",
                                   @"TTModeAlarmClock",
                                   @"TTModeSpotify",
                                   @"TTModeAirfoil",

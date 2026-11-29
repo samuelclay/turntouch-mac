@@ -12,6 +12,7 @@
 		050B418B591A85B579740307 /* Pods_Turn_Touch_Mac.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = B611485DE4201F24DDD95F6A /* Pods_Turn_Touch_Mac.framework */; };
 		068A83E949DB2624FED52864 /* TTModeTwelve.m in Sources */ = {isa = PBXBuildFile; fileRef = 028D3917657A40C009630123 /* TTModeTwelve.m */; };
 		069EF77263E792BCD620F1B9 /* TTModeHomeAssistantOptions.m in Sources */ = {isa = PBXBuildFile; fileRef = 603E6366EDAFDC4A245AC24A /* TTModeHomeAssistantOptions.m */; };
+		09328A863045FCFA0F44327D /* TTModeTwinkly.plist in Resources */ = {isa = PBXBuildFile; fileRef = B2A092900D0B87CCE46DC81F /* TTModeTwinkly.plist */; };
 		0A2654CB23EC4573B7DE1862 /* press_smartbridge.png in Resources */ = {isa = PBXBuildFile; fileRef = 5C16FF919BE94E6D8114CC4A /* press_smartbridge.png */; };
 		0A96A801E9891A9604FAB097 /* TTModeKasaDeviceOnOptions.m in Sources */ = {isa = PBXBuildFile; fileRef = DDF99CF9A89E0E94632BBB60 /* TTModeKasaDeviceOnOptions.m */; };
 		11DBE7086D5CB704E97AD6F8 /* TTModeHomeAssistant.m in Sources */ = {isa = PBXBuildFile; fileRef = E18EBB2E3A51C318000A1401 /* TTModeHomeAssistant.m */; };
@@ -450,6 +451,7 @@
 		2E624B89E04B00DC0B787DFE /* mode_kasa.png in Resources */ = {isa = PBXBuildFile; fileRef = 4B7B6A1B5565578AE1CD1E8A /* mode_kasa.png */; };
 		2F99A3A8F84EF4617C4C30E5 /* TTLocalization.m in Sources */ = {isa = PBXBuildFile; fileRef = 5ED69312E91591502D4C80AE /* TTLocalization.m */; };
 		3374FD6CCD796752EC41D36E /* TTModeKasaConnected.xib in Resources */ = {isa = PBXBuildFile; fileRef = 0BDA0A58370551B2FBE70A28 /* TTModeKasaConnected.xib */; };
+		367C53C38FFFED1601A26BD0 /* mode_twinkly.png in Resources */ = {isa = PBXBuildFile; fileRef = 27694407F4DFF736C47D950F /* mode_twinkly.png */; };
 		38CD655E3A64AD8814DAA64C /* TTModeKasaConnect.xib in Resources */ = {isa = PBXBuildFile; fileRef = 07E6194594224418E74BA36C /* TTModeKasaConnect.xib */; };
 		57F2693305BE2D3F0208CAC7 /* TTModeKasaOptions.m in Sources */ = {isa = PBXBuildFile; fileRef = 9D8AABA753E7A952CADAAD0A /* TTModeKasaOptions.m */; };
 		5DA4E0D6549E44840AB72E94 /* TTModeKasaSwitchOptions.m in Sources */ = {isa = PBXBuildFile; fileRef = 2C2EE83B6285C449DDE5D556 /* TTModeKasaSwitchOptions.m */; };
@@ -462,7 +464,9 @@
 		83572D0359087DAE7F4E8FC7 /* TTSettingsPopoverController.m in Sources */ = {isa = PBXBuildFile; fileRef = E57D40F362CC641641C4BB5B /* TTSettingsPopoverController.m */; };
 		88862C2C8AB61619726B8059 /* TTModeKasaConnect.m in Sources */ = {isa = PBXBuildFile; fileRef = B6D31B53BB08BA79AC2F5C61 /* TTModeKasaConnect.m */; };
 		8A50EC55FE9F7B95408F2197 /* TTHueModels.m in Sources */ = {isa = PBXBuildFile; fileRef = 3F080B4450C839EF70C803AB /* TTHueModels.m */; };
+		8C0BD7C3C971A8C8422D0BE9 /* TTModeTwinklyDiscovery.m in Sources */ = {isa = PBXBuildFile; fileRef = F9177C860E13C44B5E25F37E /* TTModeTwinklyDiscovery.m */; };
 		8DA952E4F1E0571A01DC5CE0 /* TTGestureDecoder.m in Sources */ = {isa = PBXBuildFile; fileRef = F6C6C11BB8655AC9634AD1AB /* TTGestureDecoder.m */; };
+		8EAE62CA60DCAB3E6ACC007E /* TTModeTwinklyDevice.m in Sources */ = {isa = PBXBuildFile; fileRef = 1CE3B9911CA74E7C40D2796C /* TTModeTwinklyDevice.m */; };
 		9152CF30A3EE25656EA0456D /* TTModeKasaDevice.m in Sources */ = {isa = PBXBuildFile; fileRef = 9A2F837BC42018A8E6F8C691 /* TTModeKasaDevice.m */; };
 		9B3BFE2384E73861B5B55C9E /* TTHomeAssistantClient.m in Sources */ = {isa = PBXBuildFile; fileRef = 89FB4AC0FA0AC92056E4F024 /* TTHomeAssistantClient.m */; };
 		9F9FB24AC17E561B68BB5B38 /* TTModeKasaConnecting.xib in Resources */ = {isa = PBXBuildFile; fileRef = B773BE21DE00A920DC4CBC9D /* TTModeKasaConnecting.xib */; };
@@ -472,6 +476,8 @@
 		B2D884DF9F1BCF1C29C91AFA /* Localization in Resources */ = {isa = PBXBuildFile; fileRef = 51B650FF6EDB5CE59DF16C94 /* Localization */; };
 		B5B2ACF04C043EC1A4A34481 /* TTModeKasaSwitchDevice.m in Sources */ = {isa = PBXBuildFile; fileRef = DA8DA040141555FDCD791892 /* TTModeKasaSwitchDevice.m */; };
 		B8040E74FA3943503A964838 /* TTModeKasa.m in Sources */ = {isa = PBXBuildFile; fileRef = C9F2318FA9226B9E03016560 /* TTModeKasa.m */; };
+		B9B5648D85C07B6C3D7EEA39 /* TTModeTwinkly.m in Sources */ = {isa = PBXBuildFile; fileRef = 69337BC99CE36A1FB4FE0242 /* TTModeTwinkly.m */; };
+		BAD9E5A7D703F947B87294D2 /* mode_twinkly.png in Resources */ = {isa = PBXBuildFile; fileRef = 27694407F4DFF736C47D950F /* mode_twinkly.png */; };
 		BB5008FB18156AFCF0CAB6F9 /* TTModeKasaConnecting.m in Sources */ = {isa = PBXBuildFile; fileRef = D765E9835795E0A3AB9BC51D /* TTModeKasaConnecting.m */; };
 		BC7D4082C2FDBF0022B88856 /* TTHomeAssistantViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 5E0F231259078F2BB9538494 /* TTHomeAssistantViewController.m */; };
 		BFE1E53BECA7FD65969081A4 /* TTModeKasaSwitchOptions.xib in Resources */ = {isa = PBXBuildFile; fileRef = C582ADF35444E327403CDAF3 /* TTModeKasaSwitchOptions.xib */; };
@@ -492,6 +498,7 @@
 		F144E2E690DC8D30FB00379F /* InfoPlist.strings in Resources */ = {isa = PBXBuildFile; fileRef = 824D3656A083E4F1A6EC7C36 /* InfoPlist.strings */; };
 		F21439C16BD4CC11F76826AE /* TTModeKasaDiscovery.m in Sources */ = {isa = PBXBuildFile; fileRef = 54BDEFE700F3C221725F39E4 /* TTModeKasaDiscovery.m */; };
 		F2FB64750EA3BFB4BBB3ED9A /* TTLocalization.m in Sources */ = {isa = PBXBuildFile; fileRef = 5ED69312E91591502D4C80AE /* TTLocalization.m */; };
+		F74DF3D07A3674BCAA76AA17 /* TTModeTwinklyOptions.m in Sources */ = {isa = PBXBuildFile; fileRef = ADE402C60B2A362CAF8C7EED /* TTModeTwinklyOptions.m */; };
 		FA0D7BAE0908414D920A7230 /* TTModeKasaDeviceToggleOptions.m in Sources */ = {isa = PBXBuildFile; fileRef = A4F2356DCBC240540FDB2521 /* TTModeKasaDeviceToggleOptions.m */; };
 		FF01CA291C46009E00F83A73 /* scripts in Resources */ = {isa = PBXBuildFile; fileRef = FF01CA281C46009E00F83A73 /* scripts */; };
 		FF01CA591C46DCC200F83A73 /* app_music.png in Resources */ = {isa = PBXBuildFile; fileRef = FF01CA2C1C46DCC200F83A73 /* app_music.png */; };
@@ -1179,6 +1186,7 @@
 		18AF63CAB0C16487DEEC333D /* pl */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.strings; name = pl; path = "Turn Touch Mac/Modes/Nanoleaf/pl.lproj/TTModeNanoleafPushlink.strings"; sourceTree = SOURCE_ROOT; };
 		18B82876653C2B673982E097 /* vi */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.strings; name = vi; path = "Turn Touch Mac/Modes/Custom/vi.lproj/TTModeCustomURLOptions.strings"; sourceTree = SOURCE_ROOT; };
 		1904CBCCC81D998958F3ECB9 /* it */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.strings; name = it; path = "Turn Touch Mac/Modes/Kasa/it.lproj/TTModeKasaOptions.strings"; sourceTree = SOURCE_ROOT; };
+		1939E91A8182B67BD8AA8267 /* TTModeTwinklyDiscovery.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = TTModeTwinklyDiscovery.h; path = "Turn Touch Mac/Modes/Twinkly/TTModeTwinklyDiscovery.h"; sourceTree = SOURCE_ROOT; };
 		194AAC3DA408E7F8FD6D92EE /* hi */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.strings; name = hi; path = "Turn Touch Mac/Modes/Nest/hi.lproj/TTModeNestSetTempOptions.strings"; sourceTree = SOURCE_ROOT; };
 		195B38FF375C6BEDB01B360A /* de */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.strings; name = de; path = "Turn Touch Mac/Modes/Sonos/de.lproj/TTModeSonosConnect.strings"; sourceTree = SOURCE_ROOT; };
 		19B3E56D156A1D43F80A4F5B /* fr */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.strings; name = fr; path = "Turn Touch Mac/Modes/Custom/fr.lproj/TTModeCustomScriptOptions.strings"; sourceTree = SOURCE_ROOT; };
@@ -1198,6 +1206,7 @@
 		1CD27A9F5679EE8881E6EDD3 /* ar */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.strings; name = ar; path = "Turn Touch Mac/Modes/Ifttt/ar.lproj/TTModeIftttAuthViewController.strings"; sourceTree = SOURCE_ROOT; };
 		1CD7E13FFFAAA5C3AFCAB945 /* pl */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.strings; name = pl; path = "Turn Touch Mac/Modes/Wemo/pl.lproj/TTModeWemoSwitchOptions.strings"; sourceTree = SOURCE_ROOT; };
 		1CDEFF4179E90B7099B450A6 /* ko */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.strings; name = ko; path = "Turn Touch Mac/Modes/Web/ko.lproj/TTModeWebWindowController.strings"; sourceTree = SOURCE_ROOT; };
+		1CE3B9911CA74E7C40D2796C /* TTModeTwinklyDevice.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = TTModeTwinklyDevice.m; path = "Turn Touch Mac/Modes/Twinkly/TTModeTwinklyDevice.m"; sourceTree = SOURCE_ROOT; };
 		1D1D2C003A2802B6DBB7976A /* vi */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.strings; name = vi; path = "Turn Touch Mac/Modes/Nanoleaf/vi.lproj/TTModeNanoleafOptions.strings"; sourceTree = SOURCE_ROOT; };
 		1D2E93655DE79FCCBE2B0FFA /* nl */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.strings; name = nl; path = "Turn Touch Mac/Modes/Custom/nl.lproj/TTModeCustomKeyboardOptions.strings"; sourceTree = SOURCE_ROOT; };
 		1D49BE6E1025D883F661BB39 /* en */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.strings; name = en; path = "Turn Touch Mac/Modes/Hue/en.lproj/TTModeHueConnected.strings"; sourceTree = SOURCE_ROOT; };
@@ -1206,6 +1215,7 @@
 		1DBFF176AF754B96BFFBF432 /* ja */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.strings; name = ja; path = "Turn Touch Mac/Modes/Spotify/ja.lproj/TTModeSpotifyVolumeJumpOptions.strings"; sourceTree = SOURCE_ROOT; };
 		1DD7067E8E9EFC3409046FBB /* he */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.strings; name = he; path = "Turn Touch Mac/Modes/Govee/he.lproj/TTModeGoveeConnected.strings"; sourceTree = SOURCE_ROOT; };
 		1DFE67F9A9C040BB4CD49279 /* zh-Hant */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.strings; name = "zh-Hant"; path = "Turn Touch Mac/Modes/Govee/zh-Hant.lproj/TTModeGoveeConnecting.strings"; sourceTree = SOURCE_ROOT; };
+		1E3D3CDB4FEC4A91380E0F49 /* TTModeTwinkly.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = TTModeTwinkly.h; path = "Turn Touch Mac/Modes/Twinkly/TTModeTwinkly.h"; sourceTree = SOURCE_ROOT; };
 		1E423FF7F7A0B38BFD53CBDB /* ru */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.strings; name = ru; path = "Turn Touch Mac/Views/Settings/ru.lproj/TTModalSettings.strings"; sourceTree = SOURCE_ROOT; };
 		1E48951493FBE329579223F8 /* id */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.strings; name = id; path = "Turn Touch Mac/Modes/Govee/id.lproj/TTModeGoveeConnecting.strings"; sourceTree = SOURCE_ROOT; };
 		1E5A39A80D550F79B5D7708D /* TTModeKasaLegacyProtocol.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = TTModeKasaLegacyProtocol.m; path = "Turn Touch Mac/Modes/Kasa/TTModeKasaLegacyProtocol.m"; sourceTree = SOURCE_ROOT; };
@@ -1273,6 +1283,7 @@
 		2725118C2EF5DC0E1CD67D71 /* vi */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.strings; name = vi; path = "Turn Touch Mac/Views/Settings/vi.lproj/TTModalSettings.strings"; sourceTree = SOURCE_ROOT; };
 		27261B1B0A676BF5AE24F1F3 /* pl */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.strings; name = pl; path = "Turn Touch Mac/Views/Pairing/pl.lproj/TTModalPairingScanningView.strings"; sourceTree = SOURCE_ROOT; };
 		275DE2B280A627B00B0FC16B /* en */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.strings; name = en; path = "Turn Touch Mac/Modes/Nanoleaf/en.lproj/TTModeNanoleafConnecting.strings"; sourceTree = SOURCE_ROOT; };
+		27694407F4DFF736C47D950F /* mode_twinkly.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; path = mode_twinkly.png; sourceTree = "<group>"; };
 		276C0AEE3EB179B50CA41C59 /* hi */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.strings; name = hi; path = hi.lproj/InfoPlist.strings; sourceTree = "<group>"; };
 		277E9342766972DCD81E3EAC /* he */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.strings; name = he; path = "Turn Touch Mac/Modes/Nest/he.lproj/TTModeNestConnect.strings"; sourceTree = SOURCE_ROOT; };
 		278B50BFDFCC06B122534E74 /* uk */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.strings; name = uk; path = "Turn Touch Mac/Modes/Hue/uk.lproj/TTModeHueConnected.strings"; sourceTree = SOURCE_ROOT; };
@@ -1503,6 +1514,7 @@
 		4B3738B337F154D9EE4037F7 /* de */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.strings; name = de; path = "Turn Touch Mac/Modes/Ifttt/de.lproj/TTModeIftttOptions.strings"; sourceTree = SOURCE_ROOT; };
 		4B5BF08C878A13372EC2155D /* th */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.strings; name = th; path = "Turn Touch Mac/Views/Settings/th.lproj/TTModalSupportView.strings"; sourceTree = SOURCE_ROOT; };
 		4B7B6A1B5565578AE1CD1E8A /* mode_kasa.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; path = mode_kasa.png; sourceTree = "<group>"; };
+		4B81FD9AE0060B16806740F6 /* TTModeTwinklyOptions.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = TTModeTwinklyOptions.h; path = "Turn Touch Mac/Modes/Twinkly/TTModeTwinklyOptions.h"; sourceTree = SOURCE_ROOT; };
 		4BAAAEEBF34E6A56CF518D76 /* th */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.strings; name = th; path = "Turn Touch Mac/Views/Settings/th.lproj/TTModalDevices.strings"; sourceTree = SOURCE_ROOT; };
 		4BDF267300EEA7F27DD5067B /* th */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.strings; name = th; path = "Turn Touch Mac/Modes/Custom/th.lproj/TTModeCustomScriptOptions.strings"; sourceTree = SOURCE_ROOT; };
 		4BE1C935C589599330E7F575 /* tr */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.strings; name = tr; path = "Turn Touch Mac/Modes/Hue/tr.lproj/TTModeHueRandomOptions.strings"; sourceTree = SOURCE_ROOT; };
@@ -1691,6 +1703,7 @@
 		68650D5FAB6D377F862CF2F9 /* en */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.strings; name = en; path = "Turn Touch Mac/Modes/Nest/en.lproj/TTModeNestAuthViewController.strings"; sourceTree = SOURCE_ROOT; };
 		6872D37CAFA0383E4F3BC7E5 /* de */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.strings; name = de; path = "Turn Touch Mac/Modes/Alarm Clock/de.lproj/TTModeAlarmSnoozeOptions.strings"; sourceTree = SOURCE_ROOT; };
 		69319A77869A8B2AB4AB6129 /* ja */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.strings; name = ja; path = "Turn Touch Mac/Modes/Wemo/ja.lproj/TTModeWemoOptions.strings"; sourceTree = SOURCE_ROOT; };
+		69337BC99CE36A1FB4FE0242 /* TTModeTwinkly.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = TTModeTwinkly.m; path = "Turn Touch Mac/Modes/Twinkly/TTModeTwinkly.m"; sourceTree = SOURCE_ROOT; };
 		6948FFC1A469FF7D94799974 /* id */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.strings; name = id; path = "Turn Touch Mac/Modes/Kasa/id.lproj/TTModeKasaConnect.strings"; sourceTree = SOURCE_ROOT; };
 		695DBE7CD56DD4E7D645BB69 /* nl */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.strings; name = nl; path = "Turn Touch Mac/Modes/Nanoleaf/nl.lproj/TTModeNanoleafSleepOptions.strings"; sourceTree = SOURCE_ROOT; };
 		69668C2C00B00EFA572CFFD2 /* vi */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.strings; name = vi; path = "Turn Touch Mac/Modes/Ifttt/vi.lproj/TTModeIftttAuthViewController.strings"; sourceTree = SOURCE_ROOT; };
@@ -1801,6 +1814,7 @@
 		7897851B2B769016B6482F78 /* he */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.strings; name = he; path = "Turn Touch Mac/Modes/Govee/he.lproj/TTModeGoveeSwitchOptions.strings"; sourceTree = SOURCE_ROOT; };
 		78F0DA28CF13E852BB10A888 /* id */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.strings; name = id; path = "Turn Touch Mac/Views/Settings/id.lproj/TTModalAbout.strings"; sourceTree = SOURCE_ROOT; };
 		78F7B579CD6AED92DBBFA8AD /* zh-Hans */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.strings; name = "zh-Hans"; path = "Turn Touch Mac/Modes/Alarm Clock/zh-Hans.lproj/TTModeAlarmSnoozeOptions.strings"; sourceTree = SOURCE_ROOT; };
+		793705C2ED08656E3CF232BE /* TTModeTwinklyDevice.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = TTModeTwinklyDevice.h; path = "Turn Touch Mac/Modes/Twinkly/TTModeTwinklyDevice.h"; sourceTree = SOURCE_ROOT; };
 		7960FD52A6FB29291C64BB46 /* it */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.strings; name = it; path = "Turn Touch Mac/Modes/Hue/it.lproj/TTModeHueOptions.strings"; sourceTree = SOURCE_ROOT; };
 		797078D89DFECDE404CB8494 /* nl */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.strings; name = nl; path = "Turn Touch Mac/Modes/Hue/nl.lproj/TTModeHueBridge.strings"; sourceTree = SOURCE_ROOT; };
 		797BEAEE67CE05BC16B1C28C /* vi */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.strings; name = vi; path = "Turn Touch Mac/Modes/Presentation/vi.lproj/TTModePresentationOptions.strings"; sourceTree = SOURCE_ROOT; };
@@ -2126,6 +2140,7 @@
 		ADA041D1D24ACD4C165D9139 /* it */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.strings; name = it; path = "Turn Touch Mac/Modes/Hue/it.lproj/TTModeHueConnected.strings"; sourceTree = SOURCE_ROOT; };
 		ADAAB903465CAC8C11F7B99E /* ru */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.strings; name = ru; path = "Turn Touch Mac/Modes/Ifttt/ru.lproj/TTModeIftttConnected.strings"; sourceTree = SOURCE_ROOT; };
 		ADAC74098E52138B8BC88498 /* zh-Hant */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.strings; name = "zh-Hant"; path = "Turn Touch Mac/Modes/Airfoil/zh-Hant.lproj/TTModeAirfoilVolumeJumpOptions.strings"; sourceTree = SOURCE_ROOT; };
+		ADE402C60B2A362CAF8C7EED /* TTModeTwinklyOptions.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = TTModeTwinklyOptions.m; path = "Turn Touch Mac/Modes/Twinkly/TTModeTwinklyOptions.m"; sourceTree = SOURCE_ROOT; };
 		AE1C1EE0FA007D847700BDCF /* tr */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.strings; name = tr; path = "Turn Touch Mac/Modes/Hue/tr.lproj/TTModeHueSleepOptions.strings"; sourceTree = SOURCE_ROOT; };
 		AE5FD12BBEADB1F8A91AA886 /* ar */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.strings; name = ar; path = "Turn Touch Mac/Views/Settings/ar.lproj/TTModalDevices.strings"; sourceTree = SOURCE_ROOT; };
 		AE7219FB91DB6DB9495B24EE /* ja */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.strings; name = ja; path = "Turn Touch Mac/Modes/Govee/ja.lproj/TTModeGoveeConnect.strings"; sourceTree = SOURCE_ROOT; };
@@ -2155,6 +2170,7 @@
 		B2148A47679DCFBE61ED9BB5 /* pt-BR */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.strings; name = "pt-BR"; path = "Turn Touch Mac/Modes/Wemo/pt-BR.lproj/TTModeWemoOptions.strings"; sourceTree = SOURCE_ROOT; };
 		B2478B161C355A1FF60280DD /* pt-BR */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.strings; name = "pt-BR"; path = "Turn Touch Mac/Modes/Presentation/pt-BR.lproj/TTModePresentationOptions.strings"; sourceTree = SOURCE_ROOT; };
 		B27143C09ACEFD74A0921715 /* zh-Hans */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.strings; name = "zh-Hans"; path = "zh-Hans.lproj/Localizable.strings"; sourceTree = "<group>"; };
+		B2A092900D0B87CCE46DC81F /* TTModeTwinkly.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; name = TTModeTwinkly.plist; path = "Turn Touch Mac/Modes/Twinkly/TTModeTwinkly.plist"; sourceTree = SOURCE_ROOT; };
 		B3759586F43C968ECE76054B /* it */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.strings; name = it; path = "Turn Touch Mac/Views/Settings/it.lproj/TTModalDevices.strings"; sourceTree = SOURCE_ROOT; };
 		B378D0787C993D199BD2E2C1 /* fr */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.strings; name = fr; path = "Turn Touch Mac/Views/Panel/fr.lproj/TTPanel.strings"; sourceTree = SOURCE_ROOT; };
 		B37E75C586E971238B87F138 /* de */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.strings; name = de; path = "Turn Touch Mac/Views/Settings/de.lproj/TTModalAbout.strings"; sourceTree = SOURCE_ROOT; };
@@ -2595,6 +2611,7 @@
 		F912446BCDD7441C73E358E3 /* fr */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.strings; name = fr; path = "Turn Touch Mac/Modes/Sonos/fr.lproj/TTModeSonosConnecting.strings"; sourceTree = SOURCE_ROOT; };
 		F91473C1BE7D48750BBF2AC0 /* it */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.strings; name = it; path = "Turn Touch Mac/Modes/Music/it.lproj/TTModeMusicVolumeJumpOptions.strings"; sourceTree = SOURCE_ROOT; };
 		F9175B77AF2CB0B9BD30B306 /* en */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.strings; name = en; path = "Turn Touch Mac/Modes/Sonos/en.lproj/TTModeSonosConnect.strings"; sourceTree = SOURCE_ROOT; };
+		F9177C860E13C44B5E25F37E /* TTModeTwinklyDiscovery.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = TTModeTwinklyDiscovery.m; path = "Turn Touch Mac/Modes/Twinkly/TTModeTwinklyDiscovery.m"; sourceTree = SOURCE_ROOT; };
 		F9AD08B95E89C1E933F6282E /* en */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.strings; name = en; path = "Turn Touch Mac/Modes/Hue/en.lproj/TTModeHuePushlink.strings"; sourceTree = SOURCE_ROOT; };
 		F9D74CF96C0EC7007C3A108A /* th */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.strings; name = th; path = "Turn Touch Mac/Modes/Wemo/th.lproj/TTModeWemoConnected.strings"; sourceTree = SOURCE_ROOT; };
 		FA161BAE2C1B49403A8E7DEE /* pt-BR */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.strings; name = "pt-BR"; path = "Turn Touch Mac/Views/Mode HUD/pt-BR.lproj/TTModeHUDView.strings"; sourceTree = SOURCE_ROOT; };
@@ -3439,6 +3456,23 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		6FD0EDDB5DF661681C5DDCA7 /* Twinkly */ = {
+			isa = PBXGroup;
+			children = (
+				1E3D3CDB4FEC4A91380E0F49 /* TTModeTwinkly.h */,
+				69337BC99CE36A1FB4FE0242 /* TTModeTwinkly.m */,
+				B2A092900D0B87CCE46DC81F /* TTModeTwinkly.plist */,
+				793705C2ED08656E3CF232BE /* TTModeTwinklyDevice.h */,
+				1CE3B9911CA74E7C40D2796C /* TTModeTwinklyDevice.m */,
+				1939E91A8182B67BD8AA8267 /* TTModeTwinklyDiscovery.h */,
+				F9177C860E13C44B5E25F37E /* TTModeTwinklyDiscovery.m */,
+				4B81FD9AE0060B16806740F6 /* TTModeTwinklyOptions.h */,
+				ADE402C60B2A362CAF8C7EED /* TTModeTwinklyOptions.m */,
+			);
+			name = Twinkly;
+			path = Twinkly;
+			sourceTree = "<group>";
+		};
 		A29B17171CABD7F2A2DDE36E /* Kasa */ = {
 			isa = PBXGroup;
 			children = (
@@ -3591,6 +3625,7 @@
 				FF01CA571C46DCC200F83A73 /* television.png */,
 				FF01CA581C46DCC200F83A73 /* vinyl.png */,
 				4B7B6A1B5565578AE1CD1E8A /* mode_kasa.png */,
+				27694407F4DFF736C47D950F /* mode_twinkly.png */,
 			);
 			path = icons;
 			sourceTree = "<group>";
@@ -3690,6 +3725,7 @@
 				A29B17171CABD7F2A2DDE36E /* Kasa */,
 				G0VE00030000000000000001 /* Govee */,
 				NANL00030000000000000001 /* Nanoleaf */,
+				6FD0EDDB5DF661681C5DDCA7 /* Twinkly */,
 			);
 			name = Modes;
 			sourceTree = "<group>";
@@ -5279,6 +5315,7 @@
 				2E624B89E04B00DC0B787DFE /* mode_kasa.png in Resources */,
 				AC7290C5FF9D05C849E8B22D /* mode_govee.png in Resources */,
 				C6A6A8B521115AC47F6A9892 /* mode_nanoleaf.png in Resources */,
+				BAD9E5A7D703F947B87294D2 /* mode_twinkly.png in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -5526,6 +5563,8 @@
 				180543782A5DE080CBD3F058 /* Localizable.strings in Resources */,
 				28366D2B5EAA50DF5A69501A /* InfoPlist.strings in Resources */,
 				D653DB0A339BB9F4D18DF186 /* mode_kasa.png in Resources */,
+				09328A863045FCFA0F44327D /* TTModeTwinkly.plist in Resources */,
+				367C53C38FFFED1601A26BD0 /* mode_twinkly.png in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -6068,6 +6107,10 @@
 				DC2F3AF672E406E92A5EF9EB /* TTGestureDecoder.m in Sources */,
 				83572D0359087DAE7F4E8FC7 /* TTSettingsPopoverController.m in Sources */,
 				F2FB64750EA3BFB4BBB3ED9A /* TTLocalization.m in Sources */,
+				B9B5648D85C07B6C3D7EEA39 /* TTModeTwinkly.m in Sources */,
+				8EAE62CA60DCAB3E6ACC007E /* TTModeTwinklyDevice.m in Sources */,
+				8C0BD7C3C971A8C8422D0BE9 /* TTModeTwinklyDiscovery.m in Sources */,
+				F74DF3D07A3674BCAA76AA17 /* TTModeTwinklyOptions.m in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
