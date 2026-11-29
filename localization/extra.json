@@ -24,5 +24,8 @@
   "Web": "Application-owned display label",
   "Video": "Application-owned display label",
   "Presentation": "Application-owned display label",
-  "Discovering services\u2026": "Application-owned display label"
+  "Discovering services…": "Application-owned display label",
+  "On": "Status of a light: switched on (an adjective, not a preposition).",
+  "Off": "Status of a light: switched off.",
+  "Forget": "Button that removes a saved light from Turn Touch until it is found again."
 }

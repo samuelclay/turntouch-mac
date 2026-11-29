@@ -1,14 +1,16 @@
 {
   "%@ minutes": [
     "Turn Touch Mac/Modes/Hue/TTModeHueSleepOptions.m",
-    "Turn Touch Mac/Modes/Nanoleaf/TTModeNanoleafSleepOptions.m"
+    "Turn Touch Mac/Modes/Nanoleaf/TTModeNanoleafSleepOptions.m",
+    "Turn Touch Mac/Modes/Twinkly/TTModeTwinklyOptions.m"
   ],
   "%@ now runs “%@”.": [
     "Turn Touch Mac/Modes/HomeAssistant/TTHomeAssistantViewController.m"
   ],
   "%@ seconds": [
     "Turn Touch Mac/Modes/Hue/TTModeHueSleepOptions.m",
-    "Turn Touch Mac/Modes/Nanoleaf/TTModeNanoleafSleepOptions.m"
+    "Turn Touch Mac/Modes/Nanoleaf/TTModeNanoleafSleepOptions.m",
+    "Turn Touch Mac/Modes/Twinkly/TTModeTwinklyOptions.m"
   ],
   "%@, %ld %@ a week": [
     "Turn Touch Mac/Modes/Alarm Clock/TTModeAlarmClockOptions.m"
@@ -42,11 +44,13 @@
   ],
   "1 minute": [
     "Turn Touch Mac/Modes/Hue/TTModeHueSleepOptions.m",
-    "Turn Touch Mac/Modes/Nanoleaf/TTModeNanoleafSleepOptions.m"
+    "Turn Touch Mac/Modes/Nanoleaf/TTModeNanoleafSleepOptions.m",
+    "Turn Touch Mac/Modes/Twinkly/TTModeTwinklyOptions.m"
   ],
   "1 second": [
     "Turn Touch Mac/Modes/Hue/TTModeHueSleepOptions.m",
-    "Turn Touch Mac/Modes/Nanoleaf/TTModeNanoleafSleepOptions.m"
+    "Turn Touch Mac/Modes/Nanoleaf/TTModeNanoleafSleepOptions.m",
+    "Turn Touch Mac/Modes/Twinkly/TTModeTwinklyOptions.m"
   ],
   "12 actions": [
     "Turn Touch Mac/Models/TTModeTwelve.m",
@@ -256,6 +260,12 @@
     "Turn Touch Mac/Modes/Govee/TTModeGovee.m",
     "Turn Touch Mac/Modes/Mac/TTModeMac.m"
   ],
+  "Built-in effect": [
+    "Turn Touch Mac/Modes/Twinkly/TTModeTwinklyDevice.m"
+  ],
+  "Built-in effect %@": [
+    "Turn Touch Mac/Modes/Twinkly/TTModeTwinklyDevice.m"
+  ],
   "Button mode": [
     "Turn Touch Mac/Views/Title Bar/TTSettingsPopoverController.m",
     "Turn Touch Mac/Views/Title Bar/TTSettingsPopoverController.m"
@@ -275,6 +285,7 @@
     "Turn Touch Mac/Modes/HomeAssistant/TTHomeAssistantViewController.m",
     "Turn Touch Mac/Modes/Kasa/TTModeKasaConnected.m",
     "Turn Touch Mac/Modes/Kasa/TTModeKasaSwitchOptions.m",
+    "Turn Touch Mac/Modes/Twinkly/TTModeTwinklyOptions.m",
     "Turn Touch Mac/TTLocalization.m",
     "Turn Touch Mac/Views/Batch Actions/TTAddActionButtonView.m",
     "Turn Touch Mac/Views/Mode Title/TTModeTitleView.m"
@@ -300,6 +311,9 @@
   ],
   "Check for updates...": [
     "Turn Touch Mac/Views/Settings/Base.lproj/TTModalAbout.xib:XvV-al-DqQ.title"
+  ],
+  "Checking...": [
+    "Turn Touch Mac/Modes/Twinkly/TTModeTwinklyOptions.m"
   ],
   "Choose File": [
     "Turn Touch Mac/Modes/Custom/Base.lproj/TTModeCustomFileOptions.xib:PnV-cl-gnM.title"
@@ -572,6 +586,9 @@
   "Decryption failed": [
     "Turn Touch Mac/Modes/Kasa/TTModeKasaKLAPProtocol.m"
   ],
+  "Delete": [
+    "Turn Touch Mac/Modes/Twinkly/TTModeTwinklyOptions.m"
+  ],
   "Device": [
     "Turn Touch Mac/Modes/Govee/Base.lproj/TTModeGoveeSwitchOptions.xib:11I-Sa-5ow.title",
     "Turn Touch Mac/Modes/Kasa/Base.lproj/TTModeKasaSwitchOptions.xib:11I-Sa-5ow.title",
@@ -607,6 +624,8 @@
   "Double tap": [
     "Application-owned status or selector label; translated only at rendering, never in state comparisons.",
     "Turn Touch Mac/Modes/HomeAssistant/TTModeHomeAssistantOptions.m",
+    "Turn Touch Mac/Modes/Twinkly/TTModeTwinklyOptions.m",
+    "Turn Touch Mac/Modes/Twinkly/TTModeTwinklyOptions.m",
     "Turn Touch Mac/Modes/Hue/Base.lproj/TTModeHueSceneOptions.xib:l8c-H8-Xlq.title",
     "Turn Touch Mac/Modes/Hue/Base.lproj/TTModeHueSleepOptions.xib:vCo-0r-Uqw.title",
     "Turn Touch Mac/Modes/Nanoleaf/Base.lproj/TTModeNanoleafSceneCustomOptions.xib:lbl-dt-c.title",
@@ -630,14 +649,24 @@
   "Early evening 2": [
     "Turn Touch Mac/Modes/Hue/TTModeHue.m"
   ],
+  "Edit": [
+    "Turn Touch Mac/Modes/Twinkly/TTModeTwinklyOptions.m"
+  ],
   "Edit IFTTT recipies": [
     "Turn Touch Mac/Modes/Ifttt/Base.lproj/TTModeIftttConnected.xib:cDQ-VD-E4K.title"
+  ],
+  "Edit group": [
+    "Turn Touch Mac/Modes/Twinkly/TTModeTwinklyOptions.m"
   ],
   "Effect": [
     "Application-owned status or selector label; translated only at rendering, never in state comparisons."
   ],
   "Effect 2": [
-    "Turn Touch Mac/Modes/Nanoleaf/TTModeNanoleaf.m"
+    "Turn Touch Mac/Modes/Nanoleaf/TTModeNanoleaf.m",
+    "Turn Touch Mac/Modes/Twinkly/TTModeTwinkly.m"
+  ],
+  "Effects saved on your lights in the Twinkly app appear here.": [
+    "Turn Touch Mac/Modes/Twinkly/TTModeTwinklyOptions.m"
   ],
   "Effra": [
     "Turn Touch Mac/Modes/Spotify/TTModeSpotify.m"
@@ -751,6 +780,9 @@
   "Find your Philips Hue": [
     "Turn Touch Mac/Modes/Hue/Base.lproj/TTModeHueConnect.xib:s9F-ZN-mqc.title"
   ],
+  "Find your Twinkly lights": [
+    "Turn Touch Mac/Modes/Twinkly/TTModeTwinklyOptions.m"
+  ],
   "Finishing sign-in…": [
     "Turn Touch Mac/Modes/HomeAssistant/TTHomeAssistantViewController.m"
   ],
@@ -759,6 +791,10 @@
   ],
   "For selected File Type, zip file is required having inside softdevice.hex and bootloader.hex": [
     "Turn Touch Mac/DFU/DFUViewController/DFUHelper.m"
+  ],
+  "Forget": [
+    "Button that removes a saved light from Turn Touch until it is found again.",
+    "Turn Touch Mac/Modes/Twinkly/TTModeTwinklyOptions.m"
   ],
   "Forget This Remote": [
     "Turn Touch Mac/Views/DFU/TTDeviceTitleView.m"
@@ -804,6 +840,18 @@
   ],
   "Govee Device": [
     "Turn Touch Mac/Modes/Govee/TTModeGoveeAPIClient.m"
+  ],
+  "Group": [
+    "Turn Touch Mac/Modes/Twinkly/TTModeTwinklyOptions.m",
+    "Turn Touch Mac/Modes/Twinkly/TTModeTwinklyOptions.m",
+    "Turn Touch Mac/Modes/Twinkly/TTModeTwinklyOptions.m"
+  ],
+  "Group name": [
+    "Turn Touch Mac/Modes/Twinkly/TTModeTwinklyOptions.m"
+  ],
+  "Groups": [
+    "Turn Touch Mac/Modes/Twinkly/TTModeTwinklyOptions.m",
+    "Turn Touch Mac/Modes/Twinkly/TTModeTwinklyOptions.m"
   ],
   "HELP": [
     "Turn Touch Mac/Views/Title Bar/TTSettingsPopoverController.m"
@@ -907,10 +955,14 @@
   "Immediate": [
     "Turn Touch Mac/Modes/Hue/TTModeHueSleepOptions.m",
     "Turn Touch Mac/Modes/Nanoleaf/TTModeNanoleafSleepOptions.m",
+    "Turn Touch Mac/Modes/Twinkly/TTModeTwinklyOptions.m",
     "Turn Touch Mac/Modes/Hue/Base.lproj/TTModeHueSleepOptions.xib:JA0-IE-ke3.title",
     "Turn Touch Mac/Modes/Hue/Base.lproj/TTModeHueSleepOptions.xib:mcm-oe-dzQ.title",
     "Turn Touch Mac/Modes/Nanoleaf/Base.lproj/TTModeNanoleafSleepOptions.xib:JA0-IE-ke3.title",
     "Turn Touch Mac/Modes/Nanoleaf/Base.lproj/TTModeNanoleafSleepOptions.xib:mcm-oe-dzQ.title"
+  ],
+  "Included in a selected group.": [
+    "Turn Touch Mac/Modes/Twinkly/TTModeTwinklyOptions.m"
   ],
   "Invalid API key": [
     "Application-owned status or selector label; translated only at rendering, never in state comparisons."
@@ -1014,13 +1066,18 @@
   ],
   "Lights": [
     "Turn Touch Mac/Modes/HomeAssistant/TTHomeAssistantViewController.m",
-    "Turn Touch Mac/Modes/HomeAssistant/TTHomeAssistantViewController.m"
+    "Turn Touch Mac/Modes/HomeAssistant/TTHomeAssistantViewController.m",
+    "Turn Touch Mac/Modes/Twinkly/TTModeTwinklyOptions.m",
+    "Turn Touch Mac/Modes/Twinkly/TTModeTwinklyOptions.m"
   ],
   "Lights and scenes": [
     "Turn Touch Mac/Modes/Hue/TTModeHue.m"
   ],
   "Lights off": [
     "Turn Touch Mac/Modes/Hue/TTModeHue.m"
+  ],
+  "Lights: %@": [
+    "Turn Touch Mac/Modes/Twinkly/TTModeTwinklyOptions.m"
   ],
   "Like changing the lights, playing music, or turning up the volume": [
     "Turn Touch Mac/Views/FTUX/TTModalFTUXView.m"
@@ -1038,9 +1095,13 @@
   "Looking for your home…": [
     "Turn Touch Mac/Modes/HomeAssistant/TTHomeAssistantViewController.m"
   ],
+  "Looking on your Wi-Fi network.": [
+    "Turn Touch Mac/Modes/Twinkly/TTModeTwinklyOptions.m"
+  ],
   "Lower brightness": [
     "Turn Touch Mac/Modes/Hue/TTModeHue.m",
-    "Turn Touch Mac/Modes/Nanoleaf/TTModeNanoleaf.m"
+    "Turn Touch Mac/Modes/Nanoleaf/TTModeNanoleaf.m",
+    "Turn Touch Mac/Modes/Twinkly/TTModeTwinkly.m"
   ],
   "Mac OS": [
     "Turn Touch Mac/Modes/Mac/TTModeMac.m"
@@ -1058,6 +1119,9 @@
   ],
   "Make sure your Nanoleaf panels are powered on and connected to the same Wi-Fi network.": [
     "Turn Touch Mac/Modes/Nanoleaf/Base.lproj/TTModeNanoleafConnect.xib:sub-ZN-mqc.title"
+  ],
+  "Make sure your Twinkly lights are plugged in and connected to the same Wi-Fi network as this Mac.": [
+    "Turn Touch Mac/Modes/Twinkly/TTModeTwinklyOptions.m"
   ],
   "Media players": [
     "Turn Touch Mac/Modes/HomeAssistant/TTHomeAssistantViewController.m",
@@ -1101,6 +1165,9 @@
     "Turn Touch Mac/Modes/Mac/TTModeMac.m",
     "Turn Touch Mac/Modes/Sonos/TTModeSonos.m"
   ],
+  "Name the group and choose its lights.": [
+    "Turn Touch Mac/Modes/Twinkly/TTModeTwinklyOptions.m"
+  ],
   "Nanoleaf": [
     "Turn Touch Mac/Modes/Nanoleaf/TTModeNanoleaf.m",
     "Turn Touch Mac/Modes/Nanoleaf/TTModeNanoleafConnected.m",
@@ -1131,6 +1198,12 @@
     "Turn Touch Mac/Modes/Hue/API/TTHueBridgeAuthenticator.m",
     "Turn Touch Mac/Modes/Hue/API/TTHueBridgeDiscovery.m"
   ],
+  "New group": [
+    "Turn Touch Mac/Modes/Twinkly/TTModeTwinklyOptions.m"
+  ],
+  "New group...": [
+    "Turn Touch Mac/Modes/Twinkly/TTModeTwinklyOptions.m"
+  ],
   "NewsBlur": [
     "Turn Touch Mac/Modes/News/TTModeNews.m"
   ],
@@ -1143,6 +1216,9 @@
   "Next album": [
     "Turn Touch Mac/Modes/Music/TTModeMusic.m",
     "Turn Touch Mac/Modes/Spotify/TTModeSpotify.m"
+  ],
+  "Next effect": [
+    "Turn Touch Mac/Modes/Twinkly/TTModeTwinkly.m"
   ],
   "Next site": [
     "Turn Touch Mac/Modes/News/TTModeNews.m"
@@ -1187,6 +1263,9 @@
   "No Nanoleaf found": [
     "Turn Touch Mac/Modes/Nanoleaf/TTModeNanoleafConnect.m"
   ],
+  "No Twinkly lights found": [
+    "Turn Touch Mac/Modes/Twinkly/TTModeTwinkly.m"
+  ],
   "No URL specified": [
     "Turn Touch Mac/Modes/Custom/TTModeCustom.m"
   ],
@@ -1196,6 +1275,12 @@
   ],
   "No data received": [
     "Turn Touch Mac/Modes/Govee/TTModeGoveeAPIClient.m"
+  ],
+  "No effects found": [
+    "Turn Touch Mac/Modes/Twinkly/TTModeTwinklyOptions.m"
+  ],
+  "No effects found yet. Make sure your lights are on the network, then refresh.": [
+    "Turn Touch Mac/Modes/Twinkly/TTModeTwinklyOptions.m"
   ],
   "No matching entities": [
     "Turn Touch Mac/Modes/HomeAssistant/TTHomeAssistantViewController.m",
@@ -1220,6 +1305,9 @@
     "Turn Touch Mac/Modes/Nanoleaf/TTModeNanoleaf.m",
     "Turn Touch Mac/Modes/Nanoleaf/TTModeNanoleaf.m"
   ],
+  "Not responding": [
+    "Turn Touch Mac/Modes/Twinkly/TTModeTwinklyOptions.m"
+  ],
   "Not valid File type": [
     "Turn Touch Mac/DFU/DFUViewController/DFUHelper.m",
     "Turn Touch Mac/DFU/DFUViewController/DFUHelper.m"
@@ -1241,8 +1329,18 @@
     "Turn Touch Mac/Modes/Alarm Clock/Base.lproj/TTModeAlarmClockOptions.xib:4YW-GP-Xgr.ibShadowedLabels[0]",
     "Turn Touch Mac/Modes/Alarm Clock/Base.lproj/TTModeAlarmClockOptions.xib:ROX-fq-TeD.ibShadowedLabels[0]"
   ],
+  "Off": [
+    "Status of a light: switched off.",
+    "Turn Touch Mac/Modes/Twinkly/TTModeTwinklyOptions.m",
+    "Turn Touch Mac/Modes/Twinkly/TTModeTwinklyOptions.m"
+  ],
   "Old DFU only supports Application upload": [
     "Turn Touch Mac/DFU/DFUImplementation/DFUOperations.m"
+  ],
+  "On": [
+    "Status of a light: switched on (an adjective, not a preposition).",
+    "Turn Touch Mac/Modes/Twinkly/TTModeTwinklyOptions.m",
+    "Turn Touch Mac/Modes/Twinkly/TTModeTwinklyOptions.m"
   ],
   "One-time alarm": [
     "Turn Touch Mac/Modes/Alarm Clock/Base.lproj/TTModeAlarmClockOptions.xib:QfF-5n-otp.title",
@@ -1281,6 +1379,9 @@
   ],
   "Pairing...": [
     "Turn Touch Mac/Views/Settings/TTModalDevices.m"
+  ],
+  "Partly on": [
+    "Turn Touch Mac/Modes/Twinkly/TTModeTwinklyOptions.m"
   ],
   "Password": [
     "Turn Touch Mac/Modes/Kasa/TTModeKasaConnected.m",
@@ -1336,7 +1437,9 @@
     "Turn Touch Mac/Modes/Music/TTModeMusic.m",
     "Turn Touch Mac/Modes/Music/TTModeMusic.m",
     "Turn Touch Mac/Modes/Music/TTModeMusic.m",
-    "Turn Touch Mac/Modes/Music/TTModeMusic.m"
+    "Turn Touch Mac/Modes/Music/TTModeMusic.m",
+    "Turn Touch Mac/Modes/Twinkly/TTModeTwinklyDevice.m",
+    "Turn Touch Mac/Modes/Twinkly/TTModeTwinklyDevice.m"
   ],
   "Please connect to Wi-Fi and try again.": [
     "Turn Touch Mac/Modes/Nanoleaf/TTModeNanoleafConnect.m"
@@ -1384,6 +1487,9 @@
   "Previous Track": [
     "Turn Touch Mac/Modes/Sonos/TTModeSonos.m"
   ],
+  "Previous effect": [
+    "Turn Touch Mac/Modes/Twinkly/TTModeTwinkly.m"
+  ],
   "Previous site": [
     "Turn Touch Mac/Modes/News/TTModeNews.m"
   ],
@@ -1428,7 +1534,8 @@
   ],
   "Raise brightness": [
     "Turn Touch Mac/Modes/Hue/TTModeHue.m",
-    "Turn Touch Mac/Modes/Nanoleaf/TTModeNanoleaf.m"
+    "Turn Touch Mac/Modes/Nanoleaf/TTModeNanoleaf.m",
+    "Turn Touch Mac/Modes/Twinkly/TTModeTwinkly.m"
   ],
   "Random": [
     "Turn Touch Mac/Modes/Hue/TTModeHue.m"
@@ -1454,6 +1561,7 @@
   ],
   "Refresh": [
     "Turn Touch Mac/Modes/HomeAssistant/TTHomeAssistantViewController.m",
+    "Turn Touch Mac/Modes/Twinkly/TTModeTwinklyOptions.m",
     "Turn Touch Mac/Modes/Hue/Base.lproj/TTModeHueBridge.xib:8ny-C0-l3w.title",
     "Turn Touch Mac/Modes/Nanoleaf/Base.lproj/TTModeNanoleafSceneCustomOptions.xib:drb-ab-c.title",
     "Turn Touch Mac/Modes/Nanoleaf/Base.lproj/TTModeNanoleafSceneCustomOptions.xib:rfb-ab-c.title"
@@ -1483,8 +1591,14 @@
     "Turn Touch Mac/Modes/Kasa/TTModeKasaSwitchOptions.m",
     "Turn Touch Mac/Modes/Wemo/TTModeWemoSwitchOptions.m"
   ],
+  "Rename": [
+    "Turn Touch Mac/Modes/Twinkly/TTModeTwinklyOptions.m"
+  ],
   "Rename This Remote": [
     "Turn Touch Mac/Views/DFU/TTDeviceTitleView.m"
+  ],
+  "Rename group": [
+    "Turn Touch Mac/Modes/Twinkly/TTModeTwinklyOptions.m"
   ],
   "Repeating alarm": [
     "Turn Touch Mac/Modes/Alarm Clock/Base.lproj/TTModeAlarmClockOptions.xib:C4a-9h-8KN.title",
@@ -1542,7 +1656,15 @@
     "Turn Touch Mac/Modes/Govee/TTModeGoveeConnected.m",
     "Turn Touch Mac/Modes/Govee/TTModeGoveeSwitchOptions.m",
     "Turn Touch Mac/Modes/Kasa/TTModeKasaConnected.m",
-    "Turn Touch Mac/Modes/Kasa/TTModeKasaSwitchOptions.m"
+    "Turn Touch Mac/Modes/Kasa/TTModeKasaSwitchOptions.m",
+    "Turn Touch Mac/Modes/Twinkly/TTModeTwinklyOptions.m"
+  ],
+  "Saved effect": [
+    "Turn Touch Mac/Modes/Twinkly/TTModeTwinklyDevice.m",
+    "Turn Touch Mac/Modes/Twinkly/TTModeTwinklyDevice.m"
+  ],
+  "Saved effect %@": [
+    "Turn Touch Mac/Modes/Twinkly/TTModeTwinklyDevice.m"
   ],
   "Scan for devices": [
     "Turn Touch Mac/Modes/Kasa/Base.lproj/TTModeKasaConnected.xib:3cG-K3-Uex.title",
@@ -1596,8 +1718,14 @@
   "Search for Sonos devices...": [
     "Turn Touch Mac/Modes/Sonos/Base.lproj/TTModeSonosConnect.xib:iqB-kf-Mgg.title"
   ],
+  "Search for Twinkly lights": [
+    "Turn Touch Mac/Modes/Twinkly/TTModeTwinklyOptions.m"
+  ],
   "Search for Wemo devices...": [
     "Turn Touch Mac/Modes/Wemo/Base.lproj/TTModeWemoConnect.xib:OBZ-nD-v7C.title"
+  ],
+  "Search for new lights": [
+    "Turn Touch Mac/Modes/Twinkly/TTModeTwinklyOptions.m"
   ],
   "Searching for Hue...": [
     "Turn Touch Mac/Modes/Hue/TTModeHueConnect.m"
@@ -1617,6 +1745,10 @@
   ],
   "Searching for Sonos...": [
     "Turn Touch Mac/Modes/Sonos/Base.lproj/TTModeSonosConnecting.xib:Jh4-Z8-if8.title"
+  ],
+  "Searching for Twinkly lights...": [
+    "Turn Touch Mac/Modes/Twinkly/TTModeTwinklyOptions.m",
+    "Turn Touch Mac/Modes/Twinkly/TTModeTwinklyOptions.m"
   ],
   "Searching for Wemo devices...": [
     "Turn Touch Mac/Modes/Wemo/TTModeWemoSwitchOptions.m"
@@ -1705,6 +1837,8 @@
   "Single tap": [
     "Application-owned status or selector label; translated only at rendering, never in state comparisons.",
     "Turn Touch Mac/Modes/HomeAssistant/TTModeHomeAssistantOptions.m",
+    "Turn Touch Mac/Modes/Twinkly/TTModeTwinklyOptions.m",
+    "Turn Touch Mac/Modes/Twinkly/TTModeTwinklyOptions.m",
     "Turn Touch Mac/Modes/Hue/Base.lproj/TTModeHueSceneOptions.xib:L2c-Gn-dhm.title",
     "Turn Touch Mac/Modes/Hue/Base.lproj/TTModeHueSleepOptions.xib:mSS-wy-Hf7.title",
     "Turn Touch Mac/Modes/Nanoleaf/Base.lproj/TTModeNanoleafSceneCustomOptions.xib:lbl-st-c.title",
@@ -1722,11 +1856,13 @@
   "Sleep": [
     "Turn Touch Mac/Modes/Hue/TTModeHue.m",
     "Turn Touch Mac/Modes/Nanoleaf/TTModeNanoleaf.m",
-    "Turn Touch Mac/Modes/Spotify/TTModeSpotify.m"
+    "Turn Touch Mac/Modes/Spotify/TTModeSpotify.m",
+    "Turn Touch Mac/Modes/Twinkly/TTModeTwinkly.m"
   ],
   "Sleep fast": [
     "Turn Touch Mac/Modes/Hue/TTModeHue.m",
-    "Turn Touch Mac/Modes/Nanoleaf/TTModeNanoleaf.m"
+    "Turn Touch Mac/Modes/Nanoleaf/TTModeNanoleaf.m",
+    "Turn Touch Mac/Modes/Twinkly/TTModeTwinkly.m"
   ],
   "Smaller text": [
     "Turn Touch Mac/Modes/News/TTModeNews.m",
@@ -1746,6 +1882,9 @@
   ],
   "Snooze duration": [
     "Turn Touch Mac/Modes/Alarm Clock/Base.lproj/TTModeAlarmSnoozeOptions.xib:ddW-lu-0sn.title"
+  ],
+  "Solid color": [
+    "Turn Touch Mac/Modes/Twinkly/TTModeTwinklyDevice.m"
   ],
   "Sonos": [
     "Turn Touch Mac/Modes/Sonos/TTModeSonos.m"
@@ -1773,6 +1912,12 @@
   "Stop alarm": [
     "Turn Touch Mac/Modes/Alarm Clock/TTModeAlarmClock.m",
     "Turn Touch Mac/Modes/Alarm Clock/TTModeAlarmClock.m"
+  ],
+  "Stop controlling this light. Searching again finds it.": [
+    "Turn Touch Mac/Modes/Twinkly/TTModeTwinklyOptions.m"
+  ],
+  "String lights and effects": [
+    "Turn Touch Mac/Modes/Twinkly/TTModeTwinkly.m"
   ],
   "Strong colors": [
     "Turn Touch Mac/Modes/Hue/Base.lproj/TTModeHueRandomOptions.xib:40w-nu-1kA.ibShadowedLabels[2]",
@@ -1904,6 +2049,12 @@
   "There are no Hex, Bin or Zip files found inside selected folder.": [
     "Turn Touch Mac/DFU/Constants/Utility.m"
   ],
+  "These lights are synced as a group in the Twinkly app, which manages its lights.": [
+    "Turn Touch Mac/Modes/Twinkly/TTModeTwinklyOptions.m"
+  ],
+  "These lights are synced as a group in the Twinkly app.": [
+    "Turn Touch Mac/Modes/Twinkly/TTModeTwinklyOptions.m"
+  ],
   "This Home Assistant user does not have permission for that action.": [
     "Turn Touch Mac/Modes/HomeAssistant/TTHomeAssistantClient.m"
   ],
@@ -1925,7 +2076,8 @@
     "Turn Touch Mac/Modes/Wemo/TTModeWemo.m"
   ],
   "Toggle on/off": [
-    "Turn Touch Mac/Modes/Nanoleaf/TTModeNanoleaf.m"
+    "Turn Touch Mac/Modes/Nanoleaf/TTModeNanoleaf.m",
+    "Turn Touch Mac/Modes/Twinkly/TTModeTwinkly.m"
   ],
   "Toggle screen": [
     "Turn Touch Mac/Modes/Mac/TTModeMac.m"
@@ -1937,7 +2089,8 @@
     "Turn Touch Mac/Modes/Ifttt/TTModeIfttt.m"
   ],
   "Trigger effect": [
-    "Turn Touch Mac/Modes/Nanoleaf/TTModeNanoleaf.m"
+    "Turn Touch Mac/Modes/Nanoleaf/TTModeNanoleaf.m",
+    "Turn Touch Mac/Modes/Twinkly/TTModeTwinkly.m"
   ],
   "Try again": [
     "Turn Touch Mac/Views/Pairing/TTModalBarButton.m"
@@ -1987,6 +2140,7 @@
   "Turn off": [
     "Turn Touch Mac/Modes/Govee/TTModeGovee.m",
     "Turn Touch Mac/Modes/Kasa/TTModeKasa.m",
+    "Turn Touch Mac/Modes/Twinkly/TTModeTwinkly.m",
     "Turn Touch Mac/Modes/Wemo/TTModeWemo.m"
   ],
   "Turn off screen": [
@@ -1995,10 +2149,14 @@
   "Turn on": [
     "Turn Touch Mac/Modes/Govee/TTModeGovee.m",
     "Turn Touch Mac/Modes/Kasa/TTModeKasa.m",
+    "Turn Touch Mac/Modes/Twinkly/TTModeTwinkly.m",
     "Turn Touch Mac/Modes/Wemo/TTModeWemo.m"
   ],
   "Turn on screen": [
     "Turn Touch Mac/Modes/Mac/TTModeMac.m"
+  ],
+  "Twinkly": [
+    "Turn Touch Mac/Modes/Twinkly/TTModeTwinkly.m"
   ],
   "Uh Oh...": [
     "Turn Touch Mac/Views/Pairing/TTModalPairingInfo.m"
