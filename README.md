@@ -190,6 +190,20 @@ released Bluetooth, layout, and Sparkle updater fixes are retained.
 Run `python3 scripts/test_hue_v2.py` to verify v2 action failures, partial errors,
 authentication, redirect rejection, and exact payloads against a local fixture.
 
+Twinkly lights are controlled over their local HTTP API, with no account. Searching
+finds every Twinkly on the network (UDP broadcast on port 5555, then a scan of the
+local /24) and saves them all. Each action controls every saved light unless its
+options select lights or groups. Lights synced as a group in the Twinkly app appear as
+a group that can be renamed; other groups can be made in Turn Touch. A light keeps one
+login token at a time, so the Twinkly app or Home Assistant logging in makes Turn Touch
+log in again on its next command. Writing a brightness or effect to a light that is off
+turns it on, so nothing is written to an off light except to turn it on, and Sleep ends
+by turning the light off and then removing dimming (`{"mode": "disabled"}`, which leaves
+it off), so it comes back at full brightness from any app. Run
+`python3 scripts/test_twinkly.py` to test the real mode and client against loopback
+Twinkly fixtures. Add `--live` to also discover real lights and read their state; it
+never changes them.
+
 Google shut down Works with Nest in September 2023. The legacy Nest mode now
 uses Home Assistant and explains that existing Nest buttons need to be assigned
 again. Its old Firebase dependency and retired Nest implementation are excluded
