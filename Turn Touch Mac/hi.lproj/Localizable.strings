@@ -182,6 +182,7 @@
 "Done" = "हो गया";
 "Double tap" = "दो बार दबाएँ";
 "Double tap actions" = "दो बार टैप करने की कार्रवाइयाँ";
+"Download Turn Touch" = "Turn Touch डाउनलोड करें";
 "Duration" = "अवधि";
 "Each button can do multiple actions" = "हर बटन कई क्रियाएँ कर सकता है";
 "Each button performs an action" = "हर बटन एक क्रिया करता है";
@@ -582,6 +583,7 @@
 "This Home Assistant user does not have permission for that action." = "इस Home Assistant उपयोगकर्ता को इस कार्रवाई की अनुमति नहीं है।";
 "This computer doesn't support Bluetooth Low Energy." = "यह कंप्यूटर Bluetooth Low Energy को सपोर्ट नहीं करता।";
 "This entity has no callable actions. Sensors are usually read-only." = "इस एंटिटी में चलाने योग्य कोई कार्रवाई नहीं है। सेंसर आमतौर पर केवल पढ़ने के लिए होते हैं।";
+"This is a development build" = "यह एक डेवलपमेंट बिल्ड है";
 "Thu" = "गुरु";
 "Title explainer" = "शीर्षक की व्याख्या";
 "Toggle device" = "डिवाइस चालू/बंद करें";
@@ -612,6 +614,7 @@
 "Uh Oh..." = "अरे नहीं...";
 "Unknown Device" = "अज्ञात डिवाइस";
 "Unknown error" = "अज्ञात त्रुटि";
+"Updates install only into the released Turn Touch app. Download it from turntouch.com to get updates." = "अपडेट केवल जारी किए गए Turn Touch ऐप में इंस्टॉल होते हैं। अपडेट पाने के लिए इसे turntouch.com से डाउनलोड करें।";
 "Upgrade to v%ld" = "v%ld में अपग्रेड करें";
 "Use access token…" = "एक्सेस टोकन इस्तेमाल करें…";
 "Use token" = "टोकन इस्तेमाल करें";

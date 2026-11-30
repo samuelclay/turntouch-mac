@@ -182,6 +182,7 @@
 "Done" = "Selesai";
 "Double tap" = "Ketuk dua kali";
 "Double tap actions" = "Aksi ketuk dua kali";
+"Download Turn Touch" = "Unduh Turn Touch";
 "Duration" = "Durasi";
 "Each button can do multiple actions" = "Setiap tombol dapat menjalankan beberapa tindakan";
 "Each button performs an action" = "Setiap tombol menjalankan tindakan";
@@ -582,6 +583,7 @@
 "This Home Assistant user does not have permission for that action." = "Pengguna Home Assistant ini tidak memiliki izin untuk tindakan tersebut.";
 "This computer doesn't support Bluetooth Low Energy." = "Komputer ini tidak mendukung Bluetooth Low Energy.";
 "This entity has no callable actions. Sensors are usually read-only." = "Entitas ini tidak memiliki tindakan yang dapat dipanggil. Sensor biasanya hanya dapat dibaca.";
+"This is a development build" = "Ini adalah versi pengembangan";
 "Thu" = "Kam";
 "Title explainer" = "Penjelasan judul";
 "Toggle device" = "Aktifkan/nonaktifkan perangkat";
@@ -612,6 +614,7 @@
 "Uh Oh..." = "Ups...";
 "Unknown Device" = "Perangkat Tidak Dikenal";
 "Unknown error" = "Kesalahan tidak diketahui";
+"Updates install only into the released Turn Touch app. Download it from turntouch.com to get updates." = "Pembaruan hanya terpasang di aplikasi Turn Touch yang dirilis. Unduh dari turntouch.com untuk mendapatkan pembaruan.";
 "Upgrade to v%ld" = "Tingkatkan ke v%ld";
 "Use access token…" = "Gunakan token akses…";
 "Use token" = "Gunakan token";

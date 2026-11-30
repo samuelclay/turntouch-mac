@@ -182,6 +182,7 @@
 "Done" = "Listo";
 "Double tap" = "Doble toque";
 "Double tap actions" = "Acciones con dos toques";
+"Download Turn Touch" = "Descargar Turn Touch";
 "Duration" = "Duración";
 "Each button can do multiple actions" = "Cada botón puede ejecutar varias acciones";
 "Each button performs an action" = "Cada botón ejecuta una acción";
@@ -582,6 +583,7 @@
 "This Home Assistant user does not have permission for that action." = "Este usuario de Home Assistant no tiene permiso para realizar esa acción.";
 "This computer doesn't support Bluetooth Low Energy." = "Este ordenador no es compatible con Bluetooth Low Energy.";
 "This entity has no callable actions. Sensors are usually read-only." = "Esta entidad no tiene acciones ejecutables. Los sensores suelen ser de solo lectura.";
+"This is a development build" = "Esta es una versión de desarrollo";
 "Thu" = "Jue";
 "Title explainer" = "Explicación del título";
 "Toggle device" = "Alternar dispositivo";
@@ -612,6 +614,7 @@
 "Uh Oh..." = "¡Vaya...!";
 "Unknown Device" = "Dispositivo desconocido";
 "Unknown error" = "Error desconocido";
+"Updates install only into the released Turn Touch app. Download it from turntouch.com to get updates." = "Las actualizaciones solo se instalan en la versión publicada de Turn Touch. Descárgala en turntouch.com para recibir actualizaciones.";
 "Upgrade to v%ld" = "Actualizar a v%ld";
 "Use access token…" = "Usar token de acceso…";
 "Use token" = "Usar token";

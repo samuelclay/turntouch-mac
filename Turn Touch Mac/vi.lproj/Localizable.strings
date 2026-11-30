@@ -182,6 +182,7 @@
 "Done" = "Xong";
 "Double tap" = "Nhấn đúp";
 "Double tap actions" = "Thao tác nhấn đúp";
+"Download Turn Touch" = "Tải Turn Touch";
 "Duration" = "Thời lượng";
 "Each button can do multiple actions" = "Mỗi nút có thể thực hiện nhiều thao tác";
 "Each button performs an action" = "Mỗi nút thực hiện một thao tác";
@@ -582,6 +583,7 @@
 "This Home Assistant user does not have permission for that action." = "Người dùng Home Assistant này không có quyền thực hiện tác vụ đó.";
 "This computer doesn't support Bluetooth Low Energy." = "Máy tính này không hỗ trợ Bluetooth Low Energy.";
 "This entity has no callable actions. Sensors are usually read-only." = "Thực thể này không có hành động nào có thể gọi. Cảm biến thường chỉ đọc.";
+"This is a development build" = "Đây là bản dựng phát triển";
 "Thu" = "T5";
 "Title explainer" = "Giải thích tiêu đề";
 "Toggle device" = "Bật/tắt thiết bị";
@@ -612,6 +614,7 @@
 "Uh Oh..." = "Ôi không...";
 "Unknown Device" = "Thiết bị không xác định";
 "Unknown error" = "Lỗi không xác định";
+"Updates install only into the released Turn Touch app. Download it from turntouch.com to get updates." = "Bản cập nhật chỉ cài vào ứng dụng Turn Touch chính thức. Tải ứng dụng từ turntouch.com để nhận bản cập nhật.";
 "Upgrade to v%ld" = "Nâng cấp lên v%ld";
 "Use access token…" = "Dùng mã truy cập…";
 "Use token" = "Dùng mã truy cập";

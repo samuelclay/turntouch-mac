@@ -12,6 +12,10 @@
 #import "PFMoveApplication.h"
 #import <ApplicationServices/ApplicationServices.h>
 #import <Sparkle/Sparkle.h>
+#import <Security/Security.h>
+
+// The Developer ID team that signs released builds.
+static NSString *const kTTReleaseTeamIdentifier = @"6W5HRS3393";
 
 @interface TTAppDelegate ()
 
@@ -55,7 +59,16 @@ void *kContextActivePanel = &kContextActivePanel;
     // so the "Check for updates..." button targeted a dead object (did nothing)
     // and scheduled background checks never reliably ran. Owning it here keeps
     // both working.
-    self.updater = [SUUpdater sharedUpdater];
+    //
+    // Sparkle only installs an update signed the same way as the running app.
+    // A local development build is ad-hoc signed, so it would download every
+    // release and then fail with "An error occurred while extracting the
+    // archive" ("The update is improperly signed"). Only released builds check.
+    if ([TTAppDelegate isReleaseSigned]) {
+        self.updater = [SUUpdater sharedUpdater];
+    } else {
+        NSLog(@" ---> Development build without the Developer ID signature; updates are off");
+    }
 
     // Install icon into the menu bar
     self.bluetoothMonitor = [[TTBluetoothMonitor alloc] init];
@@ -110,7 +123,31 @@ void *kContextActivePanel = &kContextActivePanel;
 }
 
 - (IBAction)checkForUpdates:(id)sender {
-    [self.updater checkForUpdates:sender];
+    if (self.updater) {
+        [self.updater checkForUpdates:sender];
+        return;
+    }
+    NSAlert *alert = [[NSAlert alloc] init];
+    alert.messageText = TTText(@"This is a development build");
+    alert.informativeText = TTText(@"Updates install only into the released Turn Touch app. Download it from turntouch.com to get updates.");
+    [alert addButtonWithTitle:TTText(@"Download Turn Touch")];
+    [alert addButtonWithTitle:TTText(@"Cancel")];
+    if ([alert runModal] == NSAlertFirstButtonReturn) {
+        [[NSWorkspace sharedWorkspace] openURL:[NSURL URLWithString:@"https://turntouch.com/download"]];
+    }
+}
+
++ (BOOL)isReleaseSigned {
+    SecCodeRef code = NULL;
+    if (SecCodeCopySelf(kSecCSDefaultFlags, &code) != errSecSuccess || !code) return NO;
+    CFDictionaryRef information = NULL;
+    OSStatus status = SecCodeCopySigningInformation((SecStaticCodeRef)code, kSecCSSigningInformation, &information);
+    CFRelease(code);
+    if (status != errSecSuccess || !information) return NO;
+    NSString *team = ((__bridge NSDictionary *)information)[(__bridge NSString *)kSecCodeInfoTeamIdentifier];
+    BOOL released = [team isEqualToString:kTTReleaseTeamIdentifier];
+    CFRelease(information);
+    return released;
 }
 
 - (void)applicationWillFinishLaunching:(NSNotification *)notification {

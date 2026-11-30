@@ -17,6 +17,13 @@ Keep development builds under their build paths. Never copy an ad-hoc signed
 build over `/Applications/Turn Touch Mac.app`, and never disable signature
 verification to make an update work.
 
+Development builds do not start Sparkle. Only an app signed by the Developer ID
+team `6W5HRS3393` checks for updates; any other build explains that it is a
+development build when **Check for updates** is chosen. Without this, a dev build
+downloaded each release and failed with "An error occurred while extracting the
+archive" (Sparkle logs "The update is improperly signed"), which looked like a
+broken release. Test updates from the installed, Developer ID signed app.
+
 ## Prepare and verify the release
 
 1. Record the source commit, marketing version, and increasing bundle build number.
