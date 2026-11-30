@@ -22,6 +22,7 @@
     "appcast_and_download_cache_control": "no-cache",
     "twinkly_fixture_checks": 69,
     "twinkly_live_app_checks": "toggle, brightness, sleep, next effect, group effect on four Twinkly lights",
-    "interactive_sparkle_upgrade": "Not yet performed"
+    "interactive_sparkle_upgrade": "PASS 2026-11-30T02:43Z: installed Developer ID 2.2 in /Applications -> Check for updates -> Install Update -> Install and Relaunch; running process /Applications/Turn Touch Mac.app reports 2.3 (65), Developer ID 6W5HRS3393, notarized and stapled",
+    "dev_build_update_error": "An ad-hoc development build reported 'An error occurred while extracting the archive' (Sparkle: 'The update is improperly signed'); expected for dev builds, fixed by samuelclay/turntouch-mac#20"
   }
 }
