@@ -1,21 +1,27 @@
 {
-  "version": "2.2",
-  "build": 64,
+  "version": "2.3",
+  "build": 65,
   "status": "Published",
-  "verified_at": "2026-10-25T05:40:21.969600+00:00",
-  "source_commit": "f14a58e8971b635f6e63a88af8691cce90fed933",
-  "website_commit": "1629307",
+  "verified_at": "2026-11-30T01:56:21.528849+00:00",
+  "source_commit": "0f199533",
+  "website_commit": "dfa3411",
   "architectures": [
     "arm64",
     "x86_64"
   ],
-  "notarization": "Accepted and stapled; Gatekeeper accepted",
-  "sha256": "f61a114ed3a963ea8a4f504b96eefc3537188a12f95ce8e5aca33b008526773f",
+  "signing": "Developer ID Application: Sam Clay (6W5HRS3393), exported with Xcode cloud signing",
+  "notarization": "Accepted (61afd368-ca32-432f-9a09-3eda35035d4f) and stapled; Gatekeeper accepted",
+  "sha256": "46d015b6029f2b92f4164c9dafc87c469c5a90ec25f3bf0a805931e2875d5979",
+  "length": 6463768,
   "url": "https://turntouch.com/download",
   "appcast": "https://www.turntouch.com/app/appcast/",
   "validation": {
-    "native_browser_assertions": 30,
-    "home_assistant_client_assertions": 50,
-    "download_bytes_match": true
+    "verify_mac_update_candidate": "PASS against public 2.2 (build 64 -> 65, bundle ID, Sparkle signature)",
+    "verify_mac_update_live_download": "PASS",
+    "download_bytes_match": true,
+    "appcast_and_download_cache_control": "no-cache",
+    "twinkly_fixture_checks": 69,
+    "twinkly_live_app_checks": "toggle, brightness, sleep, next effect, group effect on four Twinkly lights",
+    "interactive_sparkle_upgrade": "Not yet performed"
   }
 }
