@@ -182,6 +182,7 @@
 "Done" = "Bitti";
 "Double tap" = "Çift dokunuş";
 "Double tap actions" = "Çift dokunuş eylemleri";
+"Download Turn Touch" = "Turn Touch'ı indir";
 "Duration" = "Süre";
 "Each button can do multiple actions" = "Her düğme birden fazla işlem yapabilir";
 "Each button performs an action" = "Her düğme bir işlem yapar";
@@ -582,6 +583,7 @@
 "This Home Assistant user does not have permission for that action." = "Bu Home Assistant kullanıcısının bu işlemi yapma izni yok.";
 "This computer doesn't support Bluetooth Low Energy." = "Bu bilgisayar Bluetooth Low Energy'yi desteklemiyor.";
 "This entity has no callable actions. Sensors are usually read-only." = "Bu varlıkta çağrılabilir işlem yok. Sensörler genellikle salt okunurdur.";
+"This is a development build" = "Bu bir geliştirme sürümüdür";
 "Thu" = "Per";
 "Title explainer" = "Başlık açıklaması";
 "Toggle device" = "Cihazı aç/kapat";
@@ -612,6 +614,7 @@
 "Uh Oh..." = "Eyvah...";
 "Unknown Device" = "Bilinmeyen aygıt";
 "Unknown error" = "Bilinmeyen hata";
+"Updates install only into the released Turn Touch app. Download it from turntouch.com to get updates." = "Güncellemeler yalnızca yayımlanmış Turn Touch uygulamasına yüklenir. Güncellemeleri almak için turntouch.com adresinden indirin.";
 "Upgrade to v%ld" = "v%ld sürümüne yükselt";
 "Use access token…" = "Erişim belirteci kullan…";
 "Use token" = "Belirteci kullan";

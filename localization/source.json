@@ -286,6 +286,7 @@
     "Turn Touch Mac/Modes/Kasa/TTModeKasaConnected.m",
     "Turn Touch Mac/Modes/Kasa/TTModeKasaSwitchOptions.m",
     "Turn Touch Mac/Modes/Twinkly/TTModeTwinklyOptions.m",
+    "Turn Touch Mac/TTAppDelegate.m",
     "Turn Touch Mac/TTLocalization.m",
     "Turn Touch Mac/Views/Batch Actions/TTAddActionButtonView.m",
     "Turn Touch Mac/Views/Mode Title/TTModeTitleView.m"
@@ -633,6 +634,9 @@
   ],
   "Double tap actions": [
     "Turn Touch Mac/Views/Mode Title/TTModeTitleView.m"
+  ],
+  "Download Turn Touch": [
+    "Turn Touch Mac/TTAppDelegate.m"
   ],
   "Duration": [
     "Turn Touch Mac/Modes/Alarm Clock/Base.lproj/TTModeAlarmClockOptions.xib:hSM-hS-V9Y.title"
@@ -2064,6 +2068,9 @@
   "This entity has no callable actions. Sensors are usually read-only.": [
     "Turn Touch Mac/Modes/HomeAssistant/TTHomeAssistantViewController.m"
   ],
+  "This is a development build": [
+    "Turn Touch Mac/TTAppDelegate.m"
+  ],
   "Thu": [
     "Turn Touch Mac/Modes/Alarm Clock/Base.lproj/TTModeAlarmClockOptions.xib:j1V-BO-kf2.ibShadowedLabels[4]"
   ],
@@ -2171,6 +2178,9 @@
     "Turn Touch Mac/Modes/Hue/API/TTHueAPIClient.m",
     "Turn Touch Mac/Modes/Hue/API/TTHueBridgeAuthenticator.m",
     "Turn Touch Mac/Modes/Hue/API/TTHueModels.m"
+  ],
+  "Updates install only into the released Turn Touch app. Download it from turntouch.com to get updates.": [
+    "Turn Touch Mac/TTAppDelegate.m"
   ],
   "Upgrade to v%ld": [
     "Turn Touch Mac/Views/DFU/TTDeviceTitleView.m",

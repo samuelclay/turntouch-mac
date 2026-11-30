@@ -182,6 +182,7 @@
 "Done" = "Готово";
 "Double tap" = "Подвійне натискання";
 "Double tap actions" = "Дії за подвійного натискання";
+"Download Turn Touch" = "Завантажити Turn Touch";
 "Duration" = "Тривалість";
 "Each button can do multiple actions" = "Кожна кнопка може виконувати кілька дій";
 "Each button performs an action" = "Кожна кнопка виконує дію";
@@ -582,6 +583,7 @@
 "This Home Assistant user does not have permission for that action." = "Цей користувач Home Assistant не має дозволу на цю дію.";
 "This computer doesn't support Bluetooth Low Energy." = "Цей комп’ютер не підтримує Bluetooth Low Energy.";
 "This entity has no callable actions. Sensors are usually read-only." = "Для цієї сутності немає доступних дій. Датчики зазвичай доступні лише для читання.";
+"This is a development build" = "Це тестова версія";
 "Thu" = "Чт";
 "Title explainer" = "Пояснення заголовка";
 "Toggle device" = "Перемкнути пристрій";
@@ -612,6 +614,7 @@
 "Uh Oh..." = "Ой...";
 "Unknown Device" = "Невідомий пристрій";
 "Unknown error" = "Невідома помилка";
+"Updates install only into the released Turn Touch app. Download it from turntouch.com to get updates." = "Оновлення встановлюються лише у випущену програму Turn Touch. Завантажте її з turntouch.com, щоб отримувати оновлення.";
 "Upgrade to v%ld" = "Оновити до v%ld";
 "Use access token…" = "Використати токен доступу…";
 "Use token" = "Використати токен";
