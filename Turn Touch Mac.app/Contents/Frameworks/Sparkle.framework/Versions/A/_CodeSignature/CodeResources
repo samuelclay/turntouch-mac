@@ -10,11 +10,11 @@
 		</data>
 		<key>Resources/Autoupdate.app/Contents/MacOS/Autoupdate</key>
 		<data>
-		bmY6asLhnP4ir6wEmQZ3GJRbzRE=
+		TlLZKA23DJ22JNAar6f/cjUKivk=
 		</data>
 		<key>Resources/Autoupdate.app/Contents/MacOS/fileop</key>
 		<data>
-		O91YSDWgYE2aIlkYs1/R3b+HETc=
+		I5ZAGMYVG3rLk94JgB118xA9xC4=
 		</data>
 		<key>Resources/Autoupdate.app/Contents/PkgInfo</key>
 		<data>
@@ -318,7 +318,7 @@
 		</dict>
 		<key>Resources/Autoupdate.app/Contents/_CodeSignature/CodeResources</key>
 		<data>
-		VOttlzwLXBrAcoUB98W1yiCPjtk=
+		KbVZDv6lFmAm+3fncjAwH6I0K8M=
 		</data>
 		<key>Resources/Base.lproj/SUAutomaticUpdateAlert.nib</key>
 		<data>
@@ -1481,22 +1481,22 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			bmY6asLhnP4ir6wEmQZ3GJRbzRE=
+			TlLZKA23DJ22JNAar6f/cjUKivk=
 			</data>
 			<key>hash2</key>
 			<data>
-			LYxYoPtQpPjhSp3GfgU5LIuqGS9mpPJXzUUjxGNn8TI=
+			QvF2hwdFHqGPV4p7wAalOWlbWvp6rb9rVN8AYWbsGXo=
 			</data>
 		</dict>
 		<key>Resources/Autoupdate.app/Contents/MacOS/fileop</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			O91YSDWgYE2aIlkYs1/R3b+HETc=
+			I5ZAGMYVG3rLk94JgB118xA9xC4=
 			</data>
 			<key>hash2</key>
 			<data>
-			Eye81XxIZMX2h7RcSSIvlN90RxmosgbyiIpzOqOJUak=
+			8HyCF8BFbSi0bQGv9YTFvSCwFIvZeqZtTN6QQNMT9Rg=
 			</data>
 		</dict>
 		<key>Resources/Autoupdate.app/Contents/PkgInfo</key>
@@ -1952,11 +1952,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			VOttlzwLXBrAcoUB98W1yiCPjtk=
+			KbVZDv6lFmAm+3fncjAwH6I0K8M=
 			</data>
 			<key>hash2</key>
 			<data>
-			St3EoKYOnDy9rFpzYaBKjNSnYLbbyVVU5yh7l0XdkUU=
+			Rguk5uOW2Y9r/+A4PXIDTBoGTwL7USZognYRA1FE1ak=
 			</data>
 		</dict>
 		<key>Resources/Base.lproj/SUAutomaticUpdateAlert.nib</key>
